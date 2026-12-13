@@ -54,7 +54,20 @@ programming tool that allows users to create their own patterns without any prog
 is written in TypeScript using the Microsoft's MakeCode (PXT) framework, which uses the Blockly library.
 It provides the 2D and 3D simulation of the tree which enable users to see how their pattern would look
 on the real tree. Patterns created in Jelkly can be directly submitted to the server, where we review
-them, convert them to JavaScript, and add them to the Storži repository, where they can run on the tree. 
+them, convert them to JavaScript, and add them to the Storži repository, where they can run on the tree.
+
+For users who already know Python but do not have experience with Git, we also developed a browser-based
+Python IDE called [Jelkonda](https://github.com/Jelka-FMF/Jelkonda). Unlike most online IDEs, Jelkonda
+does not execute the code on the server, but instead uses Pyodide to run Python directly in the browser
+using WebAssembly (WASM). For code editing, it usees Monaco Editor, the same editor that powers Visual
+Studio Code. Like Jelkly, Jelkonda also provides a 3D simulation of the tree, and supports submitting
+patterns directly to the server.
+
+For fun, we also created [Jelcraft](https://github.com/Jelka-FMF/Jelcraft), a custom Minecraft server
+for visualization of Jelka FMF patterns. It is built using Minestom, an open-source reimplementation
+of the Minecraft server protocol. It communicates with Veter and Jelkob to get the current state of
+the tree in real-time, and displays it using colored entities on the correct positions in the Minecraft
+world.
 
 ## Contributing Patterns
 
@@ -66,7 +79,10 @@ languages.
 If you would like to submit a pattern but do not have programming knowledge yet, you can check out
 [Jelkly](https://jelkly.fmf.uni-lj.si/docs/), a Scratch-like visual programming tool for creating and
 submitting your own Jelka FMF patterns. It is easy to use even for beginners and people without
-programming knowledge, as it allows you to easily build programs using visual blocks. 
+programming knowledge, as it allows you to easily build programs using visual blocks. Alternatively,
+if you know Python, you can use [Jelkonda](https://jelkonda.fmf.uni-lj.si/), our browser-based Python
+IDE for creating and submitting your Jelka FMF patterns. It does not require any additional software
+installation or knowledge of Git.
 
 ## Repository Organization
 
