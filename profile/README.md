@@ -12,8 +12,9 @@ and [Acex](https://acex.si/).
 The tree is located at the entrance of the building at [Jadranska 21](https://www.google.si/maps/place/Jadranska+ulica+21,+1000+Ljubljana)
 and is lit from morning until the building closes.
 
-The main project website is available at [jelka.fmf.uni-lj.si](https://jelka.fmf.uni-lj.si/), and
-the visual pattern editor is available at [jelkly.fmf.uni-lj.si](https://jelkly.fmf.uni-lj.si/).
+The main project website is available at [jelka.fmf.uni-lj.si](https://jelka.fmf.uni-lj.si/).
+Our visual pattern editor is available at [jelkly.fmf.uni-lj.si](https://jelkly.fmf.uni-lj.si/),
+and our browser-based Python IDE for patterns is available at [jelkonda.fmf.uni-lj.si](https://jelkonda.fmf.uni-lj.si/).
 
 ## Contact
 
