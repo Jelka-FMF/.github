@@ -1,3 +1,5 @@
+![Banner](https://raw.githubusercontent.com/Jelka-FMF/.github/main/images/banner.png)
+
 # Jelka FMF
 
 Programmable Christmas tree at the Faculty of Mathematics and Physics, University of Ljubljana.
