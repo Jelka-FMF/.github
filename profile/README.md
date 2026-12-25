@@ -18,9 +18,17 @@ The main project website is available at [jelka.fmf.uni-lj.si](https://jelka.fmf
 Our visual pattern editor is available at [jelkly.fmf.uni-lj.si](https://jelkly.fmf.uni-lj.si/),
 and our browser-based Python IDE for patterns is available at [jelkonda.fmf.uni-lj.si](https://jelkonda.fmf.uni-lj.si/).
 
-## Contact
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Jelka-FMF/.github/main/images/christmas-tree-01.jpg" width="220" alt="Christmas tree" />
+  <img src="https://raw.githubusercontent.com/Jelka-FMF/.github/main/images/christmas-tree-02.jpg" width="220" alt="Christmas tree" />
+  <img src="https://raw.githubusercontent.com/Jelka-FMF/.github/main/images/christmas-tree-03.jpg" width="220" alt="Christmas tree" />
+  <img src="https://raw.githubusercontent.com/Jelka-FMF/.github/main/images/christmas-tree-04.jpg" width="220" alt="Christmas tree" />
+  <img src="https://raw.githubusercontent.com/Jelka-FMF/.github/main/images/christmas-tree-05.jpg" width="220" alt="Christmas tree" />
+</p>
 
-You can find contact information on the [project website](https://jelka.fmf.uni-lj.si/contact/).
+<!-- ## Contact -->
+
+<!-- You can find contact information on the [project website](https://jelka.fmf.uni-lj.si/contact/). -->
 
 ## How It Works
 
